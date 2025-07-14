@@ -25,12 +25,12 @@ model_fp32 = model_fp32.to(device_fp32)
 
 inputs = tokenizer(prompt, return_tensors="pt").to(device_fp32)
 
-# clear the
+# clear the memory
 if torch.cuda.is_available():
     torch.cuda.empty_cache()
     torch.cuda.reset_peak_memory_stats()
 
-# 开始计时
+
 start_fp32 = time.time()
 with torch.no_grad():
     outputs_fp32 = model_fp32.generate(
@@ -46,7 +46,6 @@ with torch.no_grad():
     )
 end_fp32 = time.time()
 
-# 获取结果与指标
 fp32_output = tokenizer.decode(outputs_fp32[0], skip_special_tokens=True)
 fp32_time = end_fp32 - start_fp32
 #fp32_mem = torch.cuda.max_memory_allocated(device=device_fp32) / 1024**2 if torch.cuda.is_available() else 0
@@ -78,12 +77,12 @@ start_4bit = time.time()
 with torch.no_grad():
     outputs_4bit = model_4bit.generate(
         **inputs,
-        do_sample=True,  # 开启采样，避免死循环
+        do_sample=True,
         top_k=50,
         top_p=0.95,
         temperature=0.9,
         max_new_tokens=100,
-        repetition_penalty=1.1,  # 可选：避免句式重复
+        repetition_penalty=1.1,
         eos_token_id=tokenizer.eos_token_id,
         pad_token_id=tokenizer.eos_token_id
     )
@@ -93,7 +92,6 @@ output_4bit = tokenizer.decode(outputs_4bit[0], skip_special_tokens=True)
 time_4bit = end_4bit - start_4bit
 #mem_4bit = torch.cuda.max_memory_allocated(device=model_4bit.device) / 1024**2 if torch.cuda.is_available() else 0
 mem_4bit = MemorySize(model_4bit)
-# ==============================
 #print the result
 print("Prompt:\n", prompt)
 print("\nFP32 Output")
