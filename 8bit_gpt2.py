@@ -2,7 +2,7 @@ from transformers import AutoTokenizer, AutoModelForCausalLM, BitsAndBytesConfig
 import torch
 import time
 
-def get_model_param_size(model):
+def MemorySize(model):
     total_params = 0
     total_bytes = 0
     for param in model.parameters():
@@ -50,7 +50,7 @@ end_fp32 = time.time()
 fp32_output = tokenizer.decode(outputs_fp32[0], skip_special_tokens=True)
 fp32_time = end_fp32 - start_fp32
 #fp32_mem = torch.cuda.max_memory_allocated(device=device_fp32) / 1024**2 if torch.cuda.is_available() else 0
-fp32_mem = get_model_param_size(model_fp32)
+fp32_mem = MemorySize(model_fp32)
 
 #4-bit Quantized
 
@@ -92,7 +92,7 @@ end_4bit = time.time()
 output_4bit = tokenizer.decode(outputs_4bit[0], skip_special_tokens=True)
 time_4bit = end_4bit - start_4bit
 #mem_4bit = torch.cuda.max_memory_allocated(device=model_4bit.device) / 1024**2 if torch.cuda.is_available() else 0
-mem_4bit = get_model_param_size(model_4bit)
+mem_4bit = MemorySize(model_4bit)
 # ==============================
 #print the result
 print("Prompt:\n", prompt)
