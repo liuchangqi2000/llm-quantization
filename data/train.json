@@ -1,0 +1,2502 @@
+[
+    {
+        "prompt": "What is the capital of Australia?",
+        "choices": [
+            "Perth",
+            "Melbourne",
+            "Canberra",
+            "Sydney"
+        ],
+        "answer": "Canberra"
+    },
+    {
+        "prompt": "What is the capital of Italy?",
+        "choices": [
+            "Rome",
+            "Florence",
+            "Venice",
+            "Milan"
+        ],
+        "answer": "Rome"
+    },
+    {
+        "prompt": "Who was the first President of the United States?",
+        "choices": [
+            "Thomas Jefferson",
+            "George Washington",
+            "Abraham Lincoln",
+            "John Adams"
+        ],
+        "answer": "George Washington"
+    },
+    {
+        "prompt": "Who wrote 'Harry Potter'?",
+        "choices": [
+            "J.K. Rowling",
+            "Suzanne Collins",
+            "J.R.R. Tolkien",
+            "George R.R. Martin"
+        ],
+        "answer": "J.K. Rowling"
+    },
+    {
+        "prompt": "The Great Wall is located in which country?",
+        "choices": [
+            "China",
+            "India",
+            "Japan",
+            "Mongolia"
+        ],
+        "answer": "China"
+    },
+    {
+        "prompt": "How many planets are in our solar system?",
+        "choices": [
+            "9",
+            "7",
+            "8",
+            "10"
+        ],
+        "answer": "8"
+    },
+    {
+        "prompt": "The Great Wall is located in which country?",
+        "choices": [
+            "India",
+            "Mongolia",
+            "Japan",
+            "China"
+        ],
+        "answer": "China"
+    },
+    {
+        "prompt": "Who discovered America in 1492?",
+        "choices": [
+            "Christopher Columbus",
+            "Leif Erikson",
+            "Ferdinand Magellan",
+            "Marco Polo"
+        ],
+        "answer": "Christopher Columbus"
+    },
+    {
+        "prompt": "What is the capital of Egypt?",
+        "choices": [
+            "Alexandria",
+            "Luxor",
+            "Giza",
+            "Cairo"
+        ],
+        "answer": "Cairo"
+    },
+    {
+        "prompt": "Which country is known as the Land of the Rising Sun?",
+        "choices": [
+            "Vietnam",
+            "Japan",
+            "China",
+            "Thailand"
+        ],
+        "answer": "Japan"
+    },
+    {
+        "prompt": "Which planet is known as the Red Planet?",
+        "choices": [
+            "Mercury",
+            "Venus",
+            "Jupiter",
+            "Mars"
+        ],
+        "answer": "Mars"
+    },
+    {
+        "prompt": "Which movie features the quote 'I'll be back'?",
+        "choices": [
+            "Die Hard",
+            "The Terminator",
+            "Rambo",
+            "Predator"
+        ],
+        "answer": "The Terminator"
+    },
+    {
+        "prompt": "The Great Wall is located in which country?",
+        "choices": [
+            "China",
+            "Japan",
+            "Mongolia",
+            "India"
+        ],
+        "answer": "China"
+    },
+    {
+        "prompt": "Which instrument has keys, pedals, and strings?",
+        "choices": [
+            "Violin",
+            "Piano",
+            "Guitar",
+            "Flute"
+        ],
+        "answer": "Piano"
+    },
+    {
+        "prompt": "Which part of the plant conducts photosynthesis?",
+        "choices": [
+            "Leaves",
+            "Flowers",
+            "Stem",
+            "Roots"
+        ],
+        "answer": "Leaves"
+    },
+    {
+        "prompt": "In which year did World War II end?",
+        "choices": [
+            "1939",
+            "1918",
+            "1945",
+            "1965"
+        ],
+        "answer": "1945"
+    },
+    {
+        "prompt": "What is the boiling point of water at sea level?",
+        "choices": [
+            "90\u00b0C",
+            "80\u00b0C",
+            "110\u00b0C",
+            "100\u00b0C"
+        ],
+        "answer": "100\u00b0C"
+    },
+    {
+        "prompt": "Which festival is known as the Festival of Lights in India?",
+        "choices": [
+            "Diwali",
+            "Eid",
+            "Holi",
+            "Navratri"
+        ],
+        "answer": "Diwali"
+    },
+    {
+        "prompt": "Who was the first President of the United States?",
+        "choices": [
+            "Abraham Lincoln",
+            "George Washington",
+            "Thomas Jefferson",
+            "John Adams"
+        ],
+        "answer": "George Washington"
+    },
+    {
+        "prompt": "Which festival is known as the Festival of Lights in India?",
+        "choices": [
+            "Holi",
+            "Eid",
+            "Navratri",
+            "Diwali"
+        ],
+        "answer": "Diwali"
+    },
+    {
+        "prompt": "Who wrote 'Harry Potter'?",
+        "choices": [
+            "Suzanne Collins",
+            "George R.R. Martin",
+            "J.K. Rowling",
+            "J.R.R. Tolkien"
+        ],
+        "answer": "J.K. Rowling"
+    },
+    {
+        "prompt": "Who was the first President of the United States?",
+        "choices": [
+            "Thomas Jefferson",
+            "Abraham Lincoln",
+            "George Washington",
+            "John Adams"
+        ],
+        "answer": "George Washington"
+    },
+    {
+        "prompt": "Which Shakespeare play features Romeo and Juliet?",
+        "choices": [
+            "Othello",
+            "Macbeth",
+            "Hamlet",
+            "Romeo and Juliet"
+        ],
+        "answer": "Romeo and Juliet"
+    },
+    {
+        "prompt": "What is the chemical symbol for water?",
+        "choices": [
+            "H2O",
+            "CO2",
+            "O2",
+            "NaCl"
+        ],
+        "answer": "H2O"
+    },
+    {
+        "prompt": "Which movie features the quote 'I'll be back'?",
+        "choices": [
+            "The Terminator",
+            "Rambo",
+            "Predator",
+            "Die Hard"
+        ],
+        "answer": "The Terminator"
+    },
+    {
+        "prompt": "What is the chemical symbol for water?",
+        "choices": [
+            "H2O",
+            "NaCl",
+            "CO2",
+            "O2"
+        ],
+        "answer": "H2O"
+    },
+    {
+        "prompt": "In which city is the Louvre Museum located?",
+        "choices": [
+            "Paris",
+            "Rome",
+            "London",
+            "New York"
+        ],
+        "answer": "Paris"
+    },
+    {
+        "prompt": "Which empire was ruled by Genghis Khan?",
+        "choices": [
+            "Ottoman Empire",
+            "Roman Empire",
+            "Mongol Empire",
+            "Persian Empire"
+        ],
+        "answer": "Mongol Empire"
+    },
+    {
+        "prompt": "Who was known as the Maid of Orl\u00e9ans?",
+        "choices": [
+            "Queen Victoria",
+            "Cleopatra",
+            "Marie Curie",
+            "Joan of Arc"
+        ],
+        "answer": "Joan of Arc"
+    },
+    {
+        "prompt": "Which country gifted the Statue of Liberty to the USA?",
+        "choices": [
+            "Germany",
+            "Italy",
+            "France",
+            "England"
+        ],
+        "answer": "France"
+    },
+    {
+        "prompt": "How many planets are in our solar system?",
+        "choices": [
+            "10",
+            "8",
+            "7",
+            "9"
+        ],
+        "answer": "8"
+    },
+    {
+        "prompt": "What is the capital of Italy?",
+        "choices": [
+            "Milan",
+            "Florence",
+            "Rome",
+            "Venice"
+        ],
+        "answer": "Rome"
+    },
+    {
+        "prompt": "In which year did World War II end?",
+        "choices": [
+            "1918",
+            "1945",
+            "1965",
+            "1939"
+        ],
+        "answer": "1945"
+    },
+    {
+        "prompt": "Which artist painted the Mona Lisa?",
+        "choices": [
+            "Vincent van Gogh",
+            "Claude Monet",
+            "Pablo Picasso",
+            "Leonardo da Vinci"
+        ],
+        "answer": "Leonardo da Vinci"
+    },
+    {
+        "prompt": "Which planet is known as the Red Planet?",
+        "choices": [
+            "Mercury",
+            "Jupiter",
+            "Mars",
+            "Venus"
+        ],
+        "answer": "Mars"
+    },
+    {
+        "prompt": "Who wrote 'Harry Potter'?",
+        "choices": [
+            "Suzanne Collins",
+            "J.R.R. Tolkien",
+            "George R.R. Martin",
+            "J.K. Rowling"
+        ],
+        "answer": "J.K. Rowling"
+    },
+    {
+        "prompt": "In which city is the Louvre Museum located?",
+        "choices": [
+            "London",
+            "Rome",
+            "New York",
+            "Paris"
+        ],
+        "answer": "Paris"
+    },
+    {
+        "prompt": "Which part of the plant conducts photosynthesis?",
+        "choices": [
+            "Stem",
+            "Leaves",
+            "Roots",
+            "Flowers"
+        ],
+        "answer": "Leaves"
+    },
+    {
+        "prompt": "Which desert is the largest in the world?",
+        "choices": [
+            "Gobi",
+            "Sahara",
+            "Kalahari",
+            "Arctic"
+        ],
+        "answer": "Sahara"
+    },
+    {
+        "prompt": "Which instrument has keys, pedals, and strings?",
+        "choices": [
+            "Guitar",
+            "Piano",
+            "Violin",
+            "Flute"
+        ],
+        "answer": "Piano"
+    },
+    {
+        "prompt": "What is the capital of Egypt?",
+        "choices": [
+            "Cairo",
+            "Alexandria",
+            "Giza",
+            "Luxor"
+        ],
+        "answer": "Cairo"
+    },
+    {
+        "prompt": "In which city is the Louvre Museum located?",
+        "choices": [
+            "Rome",
+            "Paris",
+            "New York",
+            "London"
+        ],
+        "answer": "Paris"
+    },
+    {
+        "prompt": "Which movie features the quote 'I'll be back'?",
+        "choices": [
+            "The Terminator",
+            "Predator",
+            "Rambo",
+            "Die Hard"
+        ],
+        "answer": "The Terminator"
+    },
+    {
+        "prompt": "What is the capital of Italy?",
+        "choices": [
+            "Venice",
+            "Florence",
+            "Milan",
+            "Rome"
+        ],
+        "answer": "Rome"
+    },
+    {
+        "prompt": "Which empire was ruled by Genghis Khan?",
+        "choices": [
+            "Mongol Empire",
+            "Persian Empire",
+            "Roman Empire",
+            "Ottoman Empire"
+        ],
+        "answer": "Mongol Empire"
+    },
+    {
+        "prompt": "Who was known as the Maid of Orl\u00e9ans?",
+        "choices": [
+            "Marie Curie",
+            "Queen Victoria",
+            "Cleopatra",
+            "Joan of Arc"
+        ],
+        "answer": "Joan of Arc"
+    },
+    {
+        "prompt": "What is the capital of Egypt?",
+        "choices": [
+            "Giza",
+            "Cairo",
+            "Alexandria",
+            "Luxor"
+        ],
+        "answer": "Cairo"
+    },
+    {
+        "prompt": "What is the hardest natural substance on Earth?",
+        "choices": [
+            "Iron",
+            "Diamond",
+            "Gold",
+            "Quartz"
+        ],
+        "answer": "Diamond"
+    },
+    {
+        "prompt": "How many planets are in our solar system?",
+        "choices": [
+            "7",
+            "8",
+            "9",
+            "10"
+        ],
+        "answer": "8"
+    },
+    {
+        "prompt": "What gas do plants absorb from the atmosphere?",
+        "choices": [
+            "Carbon Dioxide",
+            "Oxygen",
+            "Nitrogen",
+            "Helium"
+        ],
+        "answer": "Carbon Dioxide"
+    },
+    {
+        "prompt": "How many planets are in our solar system?",
+        "choices": [
+            "10",
+            "9",
+            "7",
+            "8"
+        ],
+        "answer": "8"
+    },
+    {
+        "prompt": "What is the capital of Australia?",
+        "choices": [
+            "Canberra",
+            "Sydney",
+            "Perth",
+            "Melbourne"
+        ],
+        "answer": "Canberra"
+    },
+    {
+        "prompt": "Which gas is essential for humans to breathe?",
+        "choices": [
+            "Oxygen",
+            "Helium",
+            "Nitrogen",
+            "Carbon Dioxide"
+        ],
+        "answer": "Oxygen"
+    },
+    {
+        "prompt": "Which country is known as the Land of the Rising Sun?",
+        "choices": [
+            "China",
+            "Vietnam",
+            "Thailand",
+            "Japan"
+        ],
+        "answer": "Japan"
+    },
+    {
+        "prompt": "What is the speed of light?",
+        "choices": [
+            "299,792 km/s",
+            "1,000 km/s",
+            "30,000 km/s",
+            "150,000 km/s"
+        ],
+        "answer": "299,792 km/s"
+    },
+    {
+        "prompt": "Which country is known as the Land of the Rising Sun?",
+        "choices": [
+            "China",
+            "Thailand",
+            "Japan",
+            "Vietnam"
+        ],
+        "answer": "Japan"
+    },
+    {
+        "prompt": "How many planets are in our solar system?",
+        "choices": [
+            "8",
+            "10",
+            "9",
+            "7"
+        ],
+        "answer": "8"
+    },
+    {
+        "prompt": "Which country is famous for the tango dance?",
+        "choices": [
+            "Mexico",
+            "Spain",
+            "Italy",
+            "Argentina"
+        ],
+        "answer": "Argentina"
+    },
+    {
+        "prompt": "What is the boiling point of water at sea level?",
+        "choices": [
+            "110\u00b0C",
+            "90\u00b0C",
+            "100\u00b0C",
+            "80\u00b0C"
+        ],
+        "answer": "100\u00b0C"
+    },
+    {
+        "prompt": "Who was the British Prime Minister during World War II?",
+        "choices": [
+            "Neville Chamberlain",
+            "Winston Churchill",
+            "Clement Attlee",
+            "Margaret Thatcher"
+        ],
+        "answer": "Winston Churchill"
+    },
+    {
+        "prompt": "The Great Wall is located in which country?",
+        "choices": [
+            "Mongolia",
+            "Japan",
+            "China",
+            "India"
+        ],
+        "answer": "China"
+    },
+    {
+        "prompt": "The Great Wall is located in which country?",
+        "choices": [
+            "India",
+            "Japan",
+            "China",
+            "Mongolia"
+        ],
+        "answer": "China"
+    },
+    {
+        "prompt": "What is the capital of France?",
+        "choices": [
+            "Paris",
+            "Rome",
+            "Berlin",
+            "London"
+        ],
+        "answer": "Paris"
+    },
+    {
+        "prompt": "Which artist painted the Mona Lisa?",
+        "choices": [
+            "Leonardo da Vinci",
+            "Pablo Picasso",
+            "Vincent van Gogh",
+            "Claude Monet"
+        ],
+        "answer": "Leonardo da Vinci"
+    },
+    {
+        "prompt": "Which desert is the largest in the world?",
+        "choices": [
+            "Gobi",
+            "Kalahari",
+            "Sahara",
+            "Arctic"
+        ],
+        "answer": "Sahara"
+    },
+    {
+        "prompt": "Which movie features the quote 'I'll be back'?",
+        "choices": [
+            "Die Hard",
+            "The Terminator",
+            "Predator",
+            "Rambo"
+        ],
+        "answer": "The Terminator"
+    },
+    {
+        "prompt": "Which Shakespeare play features Romeo and Juliet?",
+        "choices": [
+            "Othello",
+            "Hamlet",
+            "Macbeth",
+            "Romeo and Juliet"
+        ],
+        "answer": "Romeo and Juliet"
+    },
+    {
+        "prompt": "Which gas is essential for humans to breathe?",
+        "choices": [
+            "Oxygen",
+            "Nitrogen",
+            "Helium",
+            "Carbon Dioxide"
+        ],
+        "answer": "Oxygen"
+    },
+    {
+        "prompt": "Who was known as the Maid of Orl\u00e9ans?",
+        "choices": [
+            "Cleopatra",
+            "Marie Curie",
+            "Queen Victoria",
+            "Joan of Arc"
+        ],
+        "answer": "Joan of Arc"
+    },
+    {
+        "prompt": "In which year did the Titanic sink?",
+        "choices": [
+            "1912",
+            "1920",
+            "1905",
+            "1918"
+        ],
+        "answer": "1912"
+    },
+    {
+        "prompt": "In which year did World War II end?",
+        "choices": [
+            "1965",
+            "1945",
+            "1939",
+            "1918"
+        ],
+        "answer": "1945"
+    },
+    {
+        "prompt": "Which gas is essential for humans to breathe?",
+        "choices": [
+            "Helium",
+            "Oxygen",
+            "Carbon Dioxide",
+            "Nitrogen"
+        ],
+        "answer": "Oxygen"
+    },
+    {
+        "prompt": "What is the capital of France?",
+        "choices": [
+            "London",
+            "Berlin",
+            "Rome",
+            "Paris"
+        ],
+        "answer": "Paris"
+    },
+    {
+        "prompt": "What is the national sport of Japan?",
+        "choices": [
+            "Baseball",
+            "Sumo Wrestling",
+            "Karate",
+            "Judo"
+        ],
+        "answer": "Sumo Wrestling"
+    },
+    {
+        "prompt": "Which instrument has keys, pedals, and strings?",
+        "choices": [
+            "Guitar",
+            "Violin",
+            "Piano",
+            "Flute"
+        ],
+        "answer": "Piano"
+    },
+    {
+        "prompt": "What is the capital of France?",
+        "choices": [
+            "Paris",
+            "London",
+            "Berlin",
+            "Rome"
+        ],
+        "answer": "Paris"
+    },
+    {
+        "prompt": "What is the boiling point of water at sea level?",
+        "choices": [
+            "100\u00b0C",
+            "110\u00b0C",
+            "80\u00b0C",
+            "90\u00b0C"
+        ],
+        "answer": "100\u00b0C"
+    },
+    {
+        "prompt": "Which empire was ruled by Genghis Khan?",
+        "choices": [
+            "Persian Empire",
+            "Mongol Empire",
+            "Ottoman Empire",
+            "Roman Empire"
+        ],
+        "answer": "Mongol Empire"
+    },
+    {
+        "prompt": "Who was the British Prime Minister during World War II?",
+        "choices": [
+            "Winston Churchill",
+            "Neville Chamberlain",
+            "Clement Attlee",
+            "Margaret Thatcher"
+        ],
+        "answer": "Winston Churchill"
+    },
+    {
+        "prompt": "What is the capital of France?",
+        "choices": [
+            "Paris",
+            "Rome",
+            "London",
+            "Berlin"
+        ],
+        "answer": "Paris"
+    },
+    {
+        "prompt": "What is the capital of Italy?",
+        "choices": [
+            "Venice",
+            "Florence",
+            "Rome",
+            "Milan"
+        ],
+        "answer": "Rome"
+    },
+    {
+        "prompt": "Who discovered America in 1492?",
+        "choices": [
+            "Ferdinand Magellan",
+            "Marco Polo",
+            "Leif Erikson",
+            "Christopher Columbus"
+        ],
+        "answer": "Christopher Columbus"
+    },
+    {
+        "prompt": "Who was the first man to step on the moon?",
+        "choices": [
+            "Yuri Gagarin",
+            "Neil Armstrong",
+            "Buzz Aldrin",
+            "Michael Collins"
+        ],
+        "answer": "Neil Armstrong"
+    },
+    {
+        "prompt": "What is the capital of Italy?",
+        "choices": [
+            "Rome",
+            "Florence",
+            "Milan",
+            "Venice"
+        ],
+        "answer": "Rome"
+    },
+    {
+        "prompt": "Who was known as the Maid of Orl\u00e9ans?",
+        "choices": [
+            "Joan of Arc",
+            "Cleopatra",
+            "Queen Victoria",
+            "Marie Curie"
+        ],
+        "answer": "Joan of Arc"
+    },
+    {
+        "prompt": "Which country is known as the Land of the Rising Sun?",
+        "choices": [
+            "China",
+            "Vietnam",
+            "Japan",
+            "Thailand"
+        ],
+        "answer": "Japan"
+    },
+    {
+        "prompt": "Which festival is known as the Festival of Lights in India?",
+        "choices": [
+            "Diwali",
+            "Holi",
+            "Navratri",
+            "Eid"
+        ],
+        "answer": "Diwali"
+    },
+    {
+        "prompt": "Who wrote 'Harry Potter'?",
+        "choices": [
+            "George R.R. Martin",
+            "J.K. Rowling",
+            "Suzanne Collins",
+            "J.R.R. Tolkien"
+        ],
+        "answer": "J.K. Rowling"
+    },
+    {
+        "prompt": "What is the capital of Australia?",
+        "choices": [
+            "Melbourne",
+            "Perth",
+            "Sydney",
+            "Canberra"
+        ],
+        "answer": "Canberra"
+    },
+    {
+        "prompt": "Which country gifted the Statue of Liberty to the USA?",
+        "choices": [
+            "Germany",
+            "England",
+            "Italy",
+            "France"
+        ],
+        "answer": "France"
+    },
+    {
+        "prompt": "Mount Everest is located in which mountain range?",
+        "choices": [
+            "Alps",
+            "Himalayas",
+            "Rockies",
+            "Andes"
+        ],
+        "answer": "Himalayas"
+    },
+    {
+        "prompt": "What is the capital of Italy?",
+        "choices": [
+            "Florence",
+            "Venice",
+            "Milan",
+            "Rome"
+        ],
+        "answer": "Rome"
+    },
+    {
+        "prompt": "Which country is known as the Land of the Rising Sun?",
+        "choices": [
+            "Japan",
+            "Vietnam",
+            "China",
+            "Thailand"
+        ],
+        "answer": "Japan"
+    },
+    {
+        "prompt": "Which country is known as the Land of the Rising Sun?",
+        "choices": [
+            "Thailand",
+            "China",
+            "Japan",
+            "Vietnam"
+        ],
+        "answer": "Japan"
+    },
+    {
+        "prompt": "What is the capital of Italy?",
+        "choices": [
+            "Venice",
+            "Milan",
+            "Florence",
+            "Rome"
+        ],
+        "answer": "Rome"
+    },
+    {
+        "prompt": "What is the speed of light?",
+        "choices": [
+            "30,000 km/s",
+            "299,792 km/s",
+            "150,000 km/s",
+            "1,000 km/s"
+        ],
+        "answer": "299,792 km/s"
+    },
+    {
+        "prompt": "What is the national sport of Japan?",
+        "choices": [
+            "Sumo Wrestling",
+            "Karate",
+            "Baseball",
+            "Judo"
+        ],
+        "answer": "Sumo Wrestling"
+    },
+    {
+        "prompt": "What is the boiling point of water at sea level?",
+        "choices": [
+            "110\u00b0C",
+            "100\u00b0C",
+            "80\u00b0C",
+            "90\u00b0C"
+        ],
+        "answer": "100\u00b0C"
+    },
+    {
+        "prompt": "Which country is famous for the tango dance?",
+        "choices": [
+            "Mexico",
+            "Italy",
+            "Argentina",
+            "Spain"
+        ],
+        "answer": "Argentina"
+    },
+    {
+        "prompt": "Who discovered America in 1492?",
+        "choices": [
+            "Marco Polo",
+            "Ferdinand Magellan",
+            "Christopher Columbus",
+            "Leif Erikson"
+        ],
+        "answer": "Christopher Columbus"
+    },
+    {
+        "prompt": "Who discovered America in 1492?",
+        "choices": [
+            "Marco Polo",
+            "Christopher Columbus",
+            "Ferdinand Magellan",
+            "Leif Erikson"
+        ],
+        "answer": "Christopher Columbus"
+    },
+    {
+        "prompt": "What is the capital of Australia?",
+        "choices": [
+            "Sydney",
+            "Canberra",
+            "Perth",
+            "Melbourne"
+        ],
+        "answer": "Canberra"
+    },
+    {
+        "prompt": "Which country is known as the Land of the Rising Sun?",
+        "choices": [
+            "China",
+            "Japan",
+            "Vietnam",
+            "Thailand"
+        ],
+        "answer": "Japan"
+    },
+    {
+        "prompt": "Which festival is known as the Festival of Lights in India?",
+        "choices": [
+            "Navratri",
+            "Eid",
+            "Holi",
+            "Diwali"
+        ],
+        "answer": "Diwali"
+    },
+    {
+        "prompt": "Mount Everest is located in which mountain range?",
+        "choices": [
+            "Andes",
+            "Himalayas",
+            "Rockies",
+            "Alps"
+        ],
+        "answer": "Himalayas"
+    },
+    {
+        "prompt": "What is the capital of Italy?",
+        "choices": [
+            "Venice",
+            "Rome",
+            "Milan",
+            "Florence"
+        ],
+        "answer": "Rome"
+    },
+    {
+        "prompt": "Which country is known as the Land of the Rising Sun?",
+        "choices": [
+            "Japan",
+            "China",
+            "Vietnam",
+            "Thailand"
+        ],
+        "answer": "Japan"
+    },
+    {
+        "prompt": "Which country gifted the Statue of Liberty to the USA?",
+        "choices": [
+            "Germany",
+            "France",
+            "Italy",
+            "England"
+        ],
+        "answer": "France"
+    },
+    {
+        "prompt": "What is the hardest natural substance on Earth?",
+        "choices": [
+            "Diamond",
+            "Quartz",
+            "Gold",
+            "Iron"
+        ],
+        "answer": "Diamond"
+    },
+    {
+        "prompt": "What is the main language spoken in Brazil?",
+        "choices": [
+            "French",
+            "Portuguese",
+            "Spanish",
+            "English"
+        ],
+        "answer": "Portuguese"
+    },
+    {
+        "prompt": "Who was the British Prime Minister during World War II?",
+        "choices": [
+            "Winston Churchill",
+            "Margaret Thatcher",
+            "Neville Chamberlain",
+            "Clement Attlee"
+        ],
+        "answer": "Winston Churchill"
+    },
+    {
+        "prompt": "What is the speed of light?",
+        "choices": [
+            "30,000 km/s",
+            "299,792 km/s",
+            "1,000 km/s",
+            "150,000 km/s"
+        ],
+        "answer": "299,792 km/s"
+    },
+    {
+        "prompt": "In which city is the Louvre Museum located?",
+        "choices": [
+            "New York",
+            "Rome",
+            "London",
+            "Paris"
+        ],
+        "answer": "Paris"
+    },
+    {
+        "prompt": "Who wrote 'Harry Potter'?",
+        "choices": [
+            "George R.R. Martin",
+            "Suzanne Collins",
+            "J.R.R. Tolkien",
+            "J.K. Rowling"
+        ],
+        "answer": "J.K. Rowling"
+    },
+    {
+        "prompt": "Who wrote 'Harry Potter'?",
+        "choices": [
+            "J.R.R. Tolkien",
+            "George R.R. Martin",
+            "Suzanne Collins",
+            "J.K. Rowling"
+        ],
+        "answer": "J.K. Rowling"
+    },
+    {
+        "prompt": "Which desert is the largest in the world?",
+        "choices": [
+            "Arctic",
+            "Sahara",
+            "Gobi",
+            "Kalahari"
+        ],
+        "answer": "Sahara"
+    },
+    {
+        "prompt": "Which artist painted the Mona Lisa?",
+        "choices": [
+            "Claude Monet",
+            "Pablo Picasso",
+            "Leonardo da Vinci",
+            "Vincent van Gogh"
+        ],
+        "answer": "Leonardo da Vinci"
+    },
+    {
+        "prompt": "Which river is the longest in the world?",
+        "choices": [
+            "Amazon",
+            "Nile",
+            "Mississippi",
+            "Yangtze"
+        ],
+        "answer": "Nile"
+    },
+    {
+        "prompt": "Which part of the plant conducts photosynthesis?",
+        "choices": [
+            "Roots",
+            "Stem",
+            "Flowers",
+            "Leaves"
+        ],
+        "answer": "Leaves"
+    },
+    {
+        "prompt": "Which movie features the quote 'I'll be back'?",
+        "choices": [
+            "Rambo",
+            "The Terminator",
+            "Predator",
+            "Die Hard"
+        ],
+        "answer": "The Terminator"
+    },
+    {
+        "prompt": "In which city is the Louvre Museum located?",
+        "choices": [
+            "London",
+            "New York",
+            "Paris",
+            "Rome"
+        ],
+        "answer": "Paris"
+    },
+    {
+        "prompt": "What is the boiling point of water at sea level?",
+        "choices": [
+            "100\u00b0C",
+            "80\u00b0C",
+            "110\u00b0C",
+            "90\u00b0C"
+        ],
+        "answer": "100\u00b0C"
+    },
+    {
+        "prompt": "In which city is the Louvre Museum located?",
+        "choices": [
+            "Rome",
+            "New York",
+            "Paris",
+            "London"
+        ],
+        "answer": "Paris"
+    },
+    {
+        "prompt": "Which desert is the largest in the world?",
+        "choices": [
+            "Sahara",
+            "Gobi",
+            "Arctic",
+            "Kalahari"
+        ],
+        "answer": "Sahara"
+    },
+    {
+        "prompt": "What is the capital of Canada?",
+        "choices": [
+            "Montreal",
+            "Toronto",
+            "Ottawa",
+            "Vancouver"
+        ],
+        "answer": "Ottawa"
+    },
+    {
+        "prompt": "What is the national sport of Japan?",
+        "choices": [
+            "Karate",
+            "Sumo Wrestling",
+            "Judo",
+            "Baseball"
+        ],
+        "answer": "Sumo Wrestling"
+    },
+    {
+        "prompt": "Which planet is known as the Red Planet?",
+        "choices": [
+            "Jupiter",
+            "Mars",
+            "Mercury",
+            "Venus"
+        ],
+        "answer": "Mars"
+    },
+    {
+        "prompt": "Who was known as the Maid of Orl\u00e9ans?",
+        "choices": [
+            "Cleopatra",
+            "Marie Curie",
+            "Joan of Arc",
+            "Queen Victoria"
+        ],
+        "answer": "Joan of Arc"
+    },
+    {
+        "prompt": "Who was known as the Maid of Orl\u00e9ans?",
+        "choices": [
+            "Marie Curie",
+            "Joan of Arc",
+            "Queen Victoria",
+            "Cleopatra"
+        ],
+        "answer": "Joan of Arc"
+    },
+    {
+        "prompt": "What is the hardest natural substance on Earth?",
+        "choices": [
+            "Iron",
+            "Gold",
+            "Quartz",
+            "Diamond"
+        ],
+        "answer": "Diamond"
+    },
+    {
+        "prompt": "Which artist painted the Mona Lisa?",
+        "choices": [
+            "Claude Monet",
+            "Vincent van Gogh",
+            "Leonardo da Vinci",
+            "Pablo Picasso"
+        ],
+        "answer": "Leonardo da Vinci"
+    },
+    {
+        "prompt": "What is the boiling point of water at sea level?",
+        "choices": [
+            "80\u00b0C",
+            "90\u00b0C",
+            "110\u00b0C",
+            "100\u00b0C"
+        ],
+        "answer": "100\u00b0C"
+    },
+    {
+        "prompt": "Which river is the longest in the world?",
+        "choices": [
+            "Mississippi",
+            "Amazon",
+            "Yangtze",
+            "Nile"
+        ],
+        "answer": "Nile"
+    },
+    {
+        "prompt": "How many planets are in our solar system?",
+        "choices": [
+            "7",
+            "10",
+            "8",
+            "9"
+        ],
+        "answer": "8"
+    },
+    {
+        "prompt": "Which river is the longest in the world?",
+        "choices": [
+            "Amazon",
+            "Yangtze",
+            "Mississippi",
+            "Nile"
+        ],
+        "answer": "Nile"
+    },
+    {
+        "prompt": "Which country is famous for the tango dance?",
+        "choices": [
+            "Mexico",
+            "Spain",
+            "Argentina",
+            "Italy"
+        ],
+        "answer": "Argentina"
+    },
+    {
+        "prompt": "What is the chemical symbol for water?",
+        "choices": [
+            "O2",
+            "NaCl",
+            "H2O",
+            "CO2"
+        ],
+        "answer": "H2O"
+    },
+    {
+        "prompt": "Which artist painted the Mona Lisa?",
+        "choices": [
+            "Pablo Picasso",
+            "Leonardo da Vinci",
+            "Vincent van Gogh",
+            "Claude Monet"
+        ],
+        "answer": "Leonardo da Vinci"
+    },
+    {
+        "prompt": "Which river is the longest in the world?",
+        "choices": [
+            "Amazon",
+            "Mississippi",
+            "Yangtze",
+            "Nile"
+        ],
+        "answer": "Nile"
+    },
+    {
+        "prompt": "What is the boiling point of water at sea level?",
+        "choices": [
+            "90\u00b0C",
+            "80\u00b0C",
+            "100\u00b0C",
+            "110\u00b0C"
+        ],
+        "answer": "100\u00b0C"
+    },
+    {
+        "prompt": "What is the capital of Egypt?",
+        "choices": [
+            "Cairo",
+            "Alexandria",
+            "Luxor",
+            "Giza"
+        ],
+        "answer": "Cairo"
+    },
+    {
+        "prompt": "Which instrument has keys, pedals, and strings?",
+        "choices": [
+            "Violin",
+            "Guitar",
+            "Piano",
+            "Flute"
+        ],
+        "answer": "Piano"
+    },
+    {
+        "prompt": "Which empire was ruled by Genghis Khan?",
+        "choices": [
+            "Mongol Empire",
+            "Roman Empire",
+            "Persian Empire",
+            "Ottoman Empire"
+        ],
+        "answer": "Mongol Empire"
+    },
+    {
+        "prompt": "Which country is known as the Land of the Rising Sun?",
+        "choices": [
+            "China",
+            "Thailand",
+            "Vietnam",
+            "Japan"
+        ],
+        "answer": "Japan"
+    },
+    {
+        "prompt": "What is the largest mammal in the world?",
+        "choices": [
+            "Blue Whale",
+            "Giraffe",
+            "Hippopotamus",
+            "Elephant"
+        ],
+        "answer": "Blue Whale"
+    },
+    {
+        "prompt": "Who discovered America in 1492?",
+        "choices": [
+            "Marco Polo",
+            "Christopher Columbus",
+            "Leif Erikson",
+            "Ferdinand Magellan"
+        ],
+        "answer": "Christopher Columbus"
+    },
+    {
+        "prompt": "Which movie features the quote 'I'll be back'?",
+        "choices": [
+            "The Terminator",
+            "Predator",
+            "Die Hard",
+            "Rambo"
+        ],
+        "answer": "The Terminator"
+    },
+    {
+        "prompt": "Which festival is known as the Festival of Lights in India?",
+        "choices": [
+            "Diwali",
+            "Holi",
+            "Eid",
+            "Navratri"
+        ],
+        "answer": "Diwali"
+    },
+    {
+        "prompt": "Which Shakespeare play features Romeo and Juliet?",
+        "choices": [
+            "Romeo and Juliet",
+            "Macbeth",
+            "Othello",
+            "Hamlet"
+        ],
+        "answer": "Romeo and Juliet"
+    },
+    {
+        "prompt": "What is the hardest natural substance on Earth?",
+        "choices": [
+            "Iron",
+            "Quartz",
+            "Gold",
+            "Diamond"
+        ],
+        "answer": "Diamond"
+    },
+    {
+        "prompt": "Which Shakespeare play features Romeo and Juliet?",
+        "choices": [
+            "Othello",
+            "Romeo and Juliet",
+            "Hamlet",
+            "Macbeth"
+        ],
+        "answer": "Romeo and Juliet"
+    },
+    {
+        "prompt": "Who was the British Prime Minister during World War II?",
+        "choices": [
+            "Neville Chamberlain",
+            "Clement Attlee",
+            "Winston Churchill",
+            "Margaret Thatcher"
+        ],
+        "answer": "Winston Churchill"
+    },
+    {
+        "prompt": "Which river is the longest in the world?",
+        "choices": [
+            "Nile",
+            "Mississippi",
+            "Amazon",
+            "Yangtze"
+        ],
+        "answer": "Nile"
+    },
+    {
+        "prompt": "Who was known as the Maid of Orl\u00e9ans?",
+        "choices": [
+            "Queen Victoria",
+            "Marie Curie",
+            "Cleopatra",
+            "Joan of Arc"
+        ],
+        "answer": "Joan of Arc"
+    },
+    {
+        "prompt": "Which country is famous for the tango dance?",
+        "choices": [
+            "Mexico",
+            "Argentina",
+            "Spain",
+            "Italy"
+        ],
+        "answer": "Argentina"
+    },
+    {
+        "prompt": "What gas do plants absorb from the atmosphere?",
+        "choices": [
+            "Oxygen",
+            "Helium",
+            "Nitrogen",
+            "Carbon Dioxide"
+        ],
+        "answer": "Carbon Dioxide"
+    },
+    {
+        "prompt": "Who was the first man to step on the moon?",
+        "choices": [
+            "Neil Armstrong",
+            "Michael Collins",
+            "Buzz Aldrin",
+            "Yuri Gagarin"
+        ],
+        "answer": "Neil Armstrong"
+    },
+    {
+        "prompt": "What is the capital of Egypt?",
+        "choices": [
+            "Cairo",
+            "Giza",
+            "Alexandria",
+            "Luxor"
+        ],
+        "answer": "Cairo"
+    },
+    {
+        "prompt": "In which year did World War II end?",
+        "choices": [
+            "1965",
+            "1939",
+            "1945",
+            "1918"
+        ],
+        "answer": "1945"
+    },
+    {
+        "prompt": "Mount Everest is located in which mountain range?",
+        "choices": [
+            "Andes",
+            "Alps",
+            "Himalayas",
+            "Rockies"
+        ],
+        "answer": "Himalayas"
+    },
+    {
+        "prompt": "The Great Wall is located in which country?",
+        "choices": [
+            "China",
+            "Mongolia",
+            "Japan",
+            "India"
+        ],
+        "answer": "China"
+    },
+    {
+        "prompt": "What is the largest ocean on Earth?",
+        "choices": [
+            "Atlantic Ocean",
+            "Pacific Ocean",
+            "Indian Ocean",
+            "Arctic Ocean"
+        ],
+        "answer": "Pacific Ocean"
+    },
+    {
+        "prompt": "In which city is the Louvre Museum located?",
+        "choices": [
+            "Rome",
+            "New York",
+            "London",
+            "Paris"
+        ],
+        "answer": "Paris"
+    },
+    {
+        "prompt": "What is the capital of Canada?",
+        "choices": [
+            "Toronto",
+            "Vancouver",
+            "Ottawa",
+            "Montreal"
+        ],
+        "answer": "Ottawa"
+    },
+    {
+        "prompt": "What is the capital of France?",
+        "choices": [
+            "Rome",
+            "London",
+            "Berlin",
+            "Paris"
+        ],
+        "answer": "Paris"
+    },
+    {
+        "prompt": "What is the chemical symbol for water?",
+        "choices": [
+            "H2O",
+            "NaCl",
+            "O2",
+            "CO2"
+        ],
+        "answer": "H2O"
+    },
+    {
+        "prompt": "What is the capital of Italy?",
+        "choices": [
+            "Florence",
+            "Rome",
+            "Venice",
+            "Milan"
+        ],
+        "answer": "Rome"
+    },
+    {
+        "prompt": "Which planet is known as the Red Planet?",
+        "choices": [
+            "Mercury",
+            "Mars",
+            "Venus",
+            "Jupiter"
+        ],
+        "answer": "Mars"
+    },
+    {
+        "prompt": "What is the boiling point of water at sea level?",
+        "choices": [
+            "110\u00b0C",
+            "90\u00b0C",
+            "80\u00b0C",
+            "100\u00b0C"
+        ],
+        "answer": "100\u00b0C"
+    },
+    {
+        "prompt": "What is the capital of Canada?",
+        "choices": [
+            "Toronto",
+            "Vancouver",
+            "Montreal",
+            "Ottawa"
+        ],
+        "answer": "Ottawa"
+    },
+    {
+        "prompt": "Which part of the plant conducts photosynthesis?",
+        "choices": [
+            "Leaves",
+            "Stem",
+            "Roots",
+            "Flowers"
+        ],
+        "answer": "Leaves"
+    },
+    {
+        "prompt": "How many planets are in our solar system?",
+        "choices": [
+            "8",
+            "7",
+            "9",
+            "10"
+        ],
+        "answer": "8"
+    },
+    {
+        "prompt": "Which artist painted the Mona Lisa?",
+        "choices": [
+            "Leonardo da Vinci",
+            "Vincent van Gogh",
+            "Claude Monet",
+            "Pablo Picasso"
+        ],
+        "answer": "Leonardo da Vinci"
+    },
+    {
+        "prompt": "Which artist painted the Mona Lisa?",
+        "choices": [
+            "Leonardo da Vinci",
+            "Claude Monet",
+            "Vincent van Gogh",
+            "Pablo Picasso"
+        ],
+        "answer": "Leonardo da Vinci"
+    },
+    {
+        "prompt": "Who was the first man to step on the moon?",
+        "choices": [
+            "Neil Armstrong",
+            "Yuri Gagarin",
+            "Buzz Aldrin",
+            "Michael Collins"
+        ],
+        "answer": "Neil Armstrong"
+    },
+    {
+        "prompt": "What is the capital of Egypt?",
+        "choices": [
+            "Luxor",
+            "Alexandria",
+            "Giza",
+            "Cairo"
+        ],
+        "answer": "Cairo"
+    },
+    {
+        "prompt": "What is the largest ocean on Earth?",
+        "choices": [
+            "Pacific Ocean",
+            "Indian Ocean",
+            "Arctic Ocean",
+            "Atlantic Ocean"
+        ],
+        "answer": "Pacific Ocean"
+    },
+    {
+        "prompt": "Which empire was ruled by Genghis Khan?",
+        "choices": [
+            "Persian Empire",
+            "Roman Empire",
+            "Mongol Empire",
+            "Ottoman Empire"
+        ],
+        "answer": "Mongol Empire"
+    },
+    {
+        "prompt": "Who discovered America in 1492?",
+        "choices": [
+            "Ferdinand Magellan",
+            "Christopher Columbus",
+            "Marco Polo",
+            "Leif Erikson"
+        ],
+        "answer": "Christopher Columbus"
+    },
+    {
+        "prompt": "Which instrument has keys, pedals, and strings?",
+        "choices": [
+            "Piano",
+            "Guitar",
+            "Violin",
+            "Flute"
+        ],
+        "answer": "Piano"
+    },
+    {
+        "prompt": "Which country gifted the Statue of Liberty to the USA?",
+        "choices": [
+            "Germany",
+            "France",
+            "England",
+            "Italy"
+        ],
+        "answer": "France"
+    },
+    {
+        "prompt": "What is the speed of light?",
+        "choices": [
+            "30,000 km/s",
+            "1,000 km/s",
+            "150,000 km/s",
+            "299,792 km/s"
+        ],
+        "answer": "299,792 km/s"
+    },
+    {
+        "prompt": "What is the capital of Italy?",
+        "choices": [
+            "Milan",
+            "Florence",
+            "Venice",
+            "Rome"
+        ],
+        "answer": "Rome"
+    },
+    {
+        "prompt": "Who was the first man to step on the moon?",
+        "choices": [
+            "Neil Armstrong",
+            "Michael Collins",
+            "Yuri Gagarin",
+            "Buzz Aldrin"
+        ],
+        "answer": "Neil Armstrong"
+    },
+    {
+        "prompt": "What is the largest mammal in the world?",
+        "choices": [
+            "Giraffe",
+            "Blue Whale",
+            "Hippopotamus",
+            "Elephant"
+        ],
+        "answer": "Blue Whale"
+    },
+    {
+        "prompt": "Which festival is known as the Festival of Lights in India?",
+        "choices": [
+            "Diwali",
+            "Navratri",
+            "Holi",
+            "Eid"
+        ],
+        "answer": "Diwali"
+    },
+    {
+        "prompt": "Which movie features the quote 'I'll be back'?",
+        "choices": [
+            "Rambo",
+            "Die Hard",
+            "The Terminator",
+            "Predator"
+        ],
+        "answer": "The Terminator"
+    },
+    {
+        "prompt": "Which desert is the largest in the world?",
+        "choices": [
+            "Kalahari",
+            "Arctic",
+            "Sahara",
+            "Gobi"
+        ],
+        "answer": "Sahara"
+    },
+    {
+        "prompt": "Who was known as the Maid of Orl\u00e9ans?",
+        "choices": [
+            "Marie Curie",
+            "Queen Victoria",
+            "Joan of Arc",
+            "Cleopatra"
+        ],
+        "answer": "Joan of Arc"
+    },
+    {
+        "prompt": "Which country gifted the Statue of Liberty to the USA?",
+        "choices": [
+            "France",
+            "England",
+            "Germany",
+            "Italy"
+        ],
+        "answer": "France"
+    },
+    {
+        "prompt": "The Great Wall is located in which country?",
+        "choices": [
+            "Japan",
+            "Mongolia",
+            "China",
+            "India"
+        ],
+        "answer": "China"
+    },
+    {
+        "prompt": "What is the capital of Egypt?",
+        "choices": [
+            "Alexandria",
+            "Giza",
+            "Luxor",
+            "Cairo"
+        ],
+        "answer": "Cairo"
+    },
+    {
+        "prompt": "Which festival is known as the Festival of Lights in India?",
+        "choices": [
+            "Navratri",
+            "Eid",
+            "Diwali",
+            "Holi"
+        ],
+        "answer": "Diwali"
+    },
+    {
+        "prompt": "What is the capital of Italy?",
+        "choices": [
+            "Rome",
+            "Milan",
+            "Florence",
+            "Venice"
+        ],
+        "answer": "Rome"
+    },
+    {
+        "prompt": "What is the speed of light?",
+        "choices": [
+            "299,792 km/s",
+            "1,000 km/s",
+            "150,000 km/s",
+            "30,000 km/s"
+        ],
+        "answer": "299,792 km/s"
+    },
+    {
+        "prompt": "Which country gifted the Statue of Liberty to the USA?",
+        "choices": [
+            "Italy",
+            "France",
+            "Germany",
+            "England"
+        ],
+        "answer": "France"
+    },
+    {
+        "prompt": "Mount Everest is located in which mountain range?",
+        "choices": [
+            "Rockies",
+            "Andes",
+            "Himalayas",
+            "Alps"
+        ],
+        "answer": "Himalayas"
+    },
+    {
+        "prompt": "What is the national sport of Japan?",
+        "choices": [
+            "Karate",
+            "Baseball",
+            "Sumo Wrestling",
+            "Judo"
+        ],
+        "answer": "Sumo Wrestling"
+    },
+    {
+        "prompt": "In which year did World War II end?",
+        "choices": [
+            "1918",
+            "1945",
+            "1939",
+            "1965"
+        ],
+        "answer": "1945"
+    },
+    {
+        "prompt": "Mount Everest is located in which mountain range?",
+        "choices": [
+            "Rockies",
+            "Alps",
+            "Himalayas",
+            "Andes"
+        ],
+        "answer": "Himalayas"
+    },
+  {
+    "prompt": "What is the tallest mountain in the world?",
+    "choices": [
+      "Mount Everest",
+      "K2",
+      "Kangchenjunga",
+      "Lhotse"
+    ],
+    "answer": "Mount Everest"
+  },
+  {
+    "prompt": "Who painted the Mona Lisa?",
+    "choices": [
+      "Vincent van Gogh",
+      "Leonardo da Vinci",
+      "Pablo Picasso",
+      "Claude Monet"
+    ],
+    "answer": "Leonardo da Vinci"
+  },
+  {
+    "prompt": "What is the largest ocean on Earth?",
+    "choices": [
+      "Atlantic Ocean",
+      "Pacific Ocean",
+      "Indian Ocean",
+      "Arctic Ocean"
+    ],
+    "answer": "Pacific Ocean"
+  },
+  {
+    "prompt": "Which country is home to the kangaroo?",
+    "choices": [
+      "Canada",
+      "Australia",
+      "South Africa",
+      "Brazil"
+    ],
+    "answer": "Australia"
+  },
+  {
+    "prompt": "What is the chemical symbol for gold?",
+    "choices": [
+      "Au",
+      "Ag",
+      "Gd",
+      "Go"
+    ],
+    "answer": "Au"
+  },
+  {
+    "prompt": "Which planet is closest to the Sun?",
+    "choices": [
+      "Venus",
+      "Mercury",
+      "Earth",
+      "Mars"
+    ],
+    "answer": "Mercury"
+  },
+  {
+    "prompt": "In which city is the Eiffel Tower located?",
+    "choices": [
+      "London",
+      "Paris",
+      "Rome",
+      "Berlin"
+    ],
+    "answer": "Paris"
+  },
+  {
+    "prompt": "Who is known as the father of computers?",
+    "choices": [
+      "Alan Turing",
+      "Charles Babbage",
+      "John von Neumann",
+      "Bill Gates"
+    ],
+    "answer": "Charles Babbage"
+  },
+  {
+    "prompt": "What is the smallest prime number?",
+    "choices": [
+      "1",
+      "2",
+      "3",
+      "5"
+    ],
+    "answer": "2"
+  },
+  {
+    "prompt": "Which gas do plants absorb from the atmosphere?",
+    "choices": [
+      "Oxygen",
+      "Nitrogen",
+      "Carbon Dioxide",
+      "Hydrogen"
+    ],
+    "answer": "Carbon Dioxide"
+  },
+  {
+    "prompt": "Which country gifted the Statue of Liberty to the USA?",
+    "choices": [
+      "France",
+      "England",
+      "Germany",
+      "Spain"
+    ],
+    "answer": "France"
+  },
+  {
+    "prompt": "What is the hardest natural substance on Earth?",
+    "choices": [
+      "Gold",
+      "Diamond",
+      "Steel",
+      "Quartz"
+    ],
+    "answer": "Diamond"
+  },
+  {
+    "prompt": "Which continent is known as the 'Dark Continent'?",
+    "choices": [
+      "Asia",
+      "Africa",
+      "Europe",
+      "South America"
+    ],
+    "answer": "Africa"
+  },
+  {
+    "prompt": "What is the freezing point of water in Celsius?",
+    "choices": [
+      "0",
+      "32",
+      "100",
+      "-10"
+    ],
+    "answer": "0"
+  },
+  {
+    "prompt": "Which is the largest mammal in the world?",
+    "choices": [
+      "African Elephant",
+      "Blue Whale",
+      "Giraffe",
+      "Hippopotamus"
+    ],
+    "answer": "Blue Whale"
+  },
+  {
+    "prompt": "What is the main ingredient in guacamole?",
+    "choices": [
+      "Tomato",
+      "Avocado",
+      "Cucumber",
+      "Lettuce"
+    ],
+    "answer": "Avocado"
+  },
+  {
+    "prompt": "Who developed the theory of relativity?",
+    "choices": [
+      "Isaac Newton",
+      "Albert Einstein",
+      "Galileo Galilei",
+      "Niels Bohr"
+    ],
+    "answer": "Albert Einstein"
+  },
+  {
+    "prompt": "Which language has the most native speakers?",
+    "choices": [
+      "English",
+      "Mandarin Chinese",
+      "Spanish",
+      "Hindi"
+    ],
+    "answer": "Mandarin Chinese"
+  },
+  {
+    "prompt": "Which is the smallest planet in our solar system?",
+    "choices": [
+      "Mercury",
+      "Mars",
+      "Venus",
+      "Pluto"
+    ],
+    "answer": "Mercury"
+  },
+  {
+    "prompt": "What is the boiling point of water in Celsius?",
+    "choices": [
+      "90",
+      "100",
+      "110",
+      "120"
+    ],
+    "answer": "100"
+  },
+  {
+    "prompt": "What is the capital city of Japan?",
+    "choices": [
+      "Beijing",
+      "Seoul",
+      "Tokyo",
+      "Kyoto"
+    ],
+    "answer": "Tokyo"
+  },
+  {
+    "prompt": "Which element has the chemical symbol 'O'?",
+    "choices": [
+      "Osmium",
+      "Oxygen",
+      "Ozone",
+      "Oxide"
+    ],
+    "answer": "Oxygen"
+  },
+  {
+    "prompt": "How many continents are there on Earth?",
+    "choices": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "answer": "7"
+  },
+  {
+    "prompt": "Which country is famous for the Great Wall?",
+    "choices": [
+      "Japan",
+      "China",
+      "India",
+      "Mongolia"
+    ],
+    "answer": "China"
+  },
+  {
+    "prompt": "What is the square root of 64?",
+    "choices": [
+      "6",
+      "8",
+      "7",
+      "9"
+    ],
+    "answer": "8"
+  },
+  {
+    "prompt": "Who invented the light bulb?",
+    "choices": [
+      "Nikola Tesla",
+      "Thomas Edison",
+      "Alexander Graham Bell",
+      "James Watt"
+    ],
+    "answer": "Thomas Edison"
+  },
+  {
+    "prompt": "Which blood type is known as the universal donor?",
+    "choices": [
+      "O-",
+      "O+",
+      "A-",
+      "AB+"
+    ],
+    "answer": "O-"
+  },
+  {
+    "prompt": "What is the main gas found in the air we breathe?",
+    "choices": [
+      "Oxygen",
+      "Nitrogen",
+      "Carbon Dioxide",
+      "Helium"
+    ],
+    "answer": "Nitrogen"
+  },
+  {
+    "prompt": "Which instrument measures atmospheric pressure?",
+    "choices": [
+      "Thermometer",
+      "Barometer",
+      "Hygrometer",
+      "Anemometer"
+    ],
+    "answer": "Barometer"
+  },
+  {
+    "prompt": "Which city hosted the 2016 Summer Olympics?",
+    "choices": [
+      "Tokyo",
+      "Rio de Janeiro",
+      "Beijing",
+      "London"
+    ],
+    "answer": "Rio de Janeiro"
+  },
+  {
+    "prompt": "What is the largest organ in the human body?",
+    "choices": [
+      "Heart",
+      "Skin",
+      "Liver",
+      "Lungs"
+    ],
+    "answer": "Skin"
+  },
+  {
+    "prompt": "Who was the first man to walk on the Moon?",
+    "choices": [
+      "Yuri Gagarin",
+      "Neil Armstrong",
+      "Buzz Aldrin",
+      "Michael Collins"
+    ],
+    "answer": "Neil Armstrong"
+  },
+  {
+    "prompt": "Which country is known as the Land of the Rising Sun?",
+    "choices": [
+      "China",
+      "Japan",
+      "Thailand",
+      "Vietnam"
+    ],
+    "answer": "Japan"
+  },
+  {
+    "prompt": "What is H2SO4 commonly known as?",
+    "choices": [
+      "Hydrochloric Acid",
+      "Sulfuric Acid",
+      "Nitric Acid",
+      "Acetic Acid"
+    ],
+    "answer": "Sulfuric Acid"
+  },
+  {
+    "prompt": "Which planet has the most moons?",
+    "choices": [
+      "Earth",
+      "Mars",
+      "Jupiter",
+      "Saturn"
+    ],
+    "answer": "Saturn"
+  },
+  {
+    "prompt": "What is the main language spoken in Brazil?",
+    "choices": [
+      "Spanish",
+      "Portuguese",
+      "French",
+      "English"
+    ],
+    "answer": "Portuguese"
+  },
+  {
+    "prompt": "What is the fastest land animal?",
+    "choices": [
+      "Cheetah",
+      "Leopard",
+      "Lion",
+      "Horse"
+    ],
+    "answer": "Cheetah"
+  },
+  {
+    "prompt": "Which metal is liquid at room temperature?",
+    "choices": [
+      "Mercury",
+      "Lead",
+      "Aluminum",
+      "Copper"
+    ],
+    "answer": "Mercury"
+  },
+  {
+    "prompt": "What is the capital city of Canada?",
+    "choices": [
+      "Toronto",
+      "Ottawa",
+      "Vancouver",
+      "Montreal"
+    ],
+    "answer": "Ottawa"
+  },
+  {
+    "prompt": "Who discovered penicillin?",
+    "choices": [
+      "Louis Pasteur",
+      "Alexander Fleming",
+      "Marie Curie",
+      "Joseph Lister"
+    ],
+    "answer": "Alexander Fleming"
+  },
+  {
+    "prompt": "Which country won the FIFA World Cup in 2018?",
+    "choices": [
+      "Germany",
+      "Brazil",
+      "France",
+      "Argentina"
+    ],
+    "answer": "France"
+  },
+  {
+    "prompt": "What is the largest planet in our solar system?",
+    "choices": [
+      "Earth",
+      "Jupiter",
+      "Saturn",
+      "Neptune"
+    ],
+    "answer": "Jupiter"
+  },
+  {
+    "prompt": "In which year did the Titanic sink?",
+    "choices": [
+      "1910",
+      "1912",
+      "1914",
+      "1916"
+    ],
+    "answer": "1912"
+  },
+  {
+    "prompt": "Which animal is known as the King of the Jungle?",
+    "choices": [
+      "Tiger",
+      "Lion",
+      "Elephant",
+      "Bear"
+    ],
+    "answer": "Lion"
+  },
+  {
+    "prompt": "What is the currency of the United Kingdom?",
+    "choices": [
+      "Dollar",
+      "Euro",
+      "Pound Sterling",
+      "Yen"
+    ],
+    "answer": "Pound Sterling"
+  },
+  {
+    "prompt": "Which planet is known for its rings?",
+    "choices": [
+      "Jupiter",
+      "Saturn",
+      "Uranus",
+      "Neptune"
+    ],
+    "answer": "Saturn"
+  },
+  {
+    "prompt": "What is the main ingredient in bread?",
+    "choices": [
+      "Flour",
+      "Rice",
+      "Corn",
+      "Oats"
+    ],
+    "answer": "Flour"
+  },
+  {
+    "prompt": "Who wrote 'Harry Potter'?",
+    "choices": [
+      "J.K. Rowling",
+      "J.R.R. Tolkien",
+      "George R.R. Martin",
+      "Suzanne Collins"
+    ],
+    "answer": "J.K. Rowling"
+  },
+  {
+    "prompt": "What is the speed of light in vacuum (approx.)?",
+    "choices": [
+      "3,000 km/s",
+      "30,000 km/s",
+      "300,000 km/s",
+      "3,000,000 km/s"
+    ],
+    "answer": "300,000 km/s"
+  },
+  {
+    "prompt": "Which desert is the largest in the world?",
+    "choices": [
+      "Gobi",
+      "Kalahari",
+      "Sahara",
+      "Antarctic"
+    ],
+    "answer": "Antarctic"
+  }
+]
